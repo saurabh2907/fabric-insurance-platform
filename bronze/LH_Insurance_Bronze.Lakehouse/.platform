@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Lakehouse",
+    "displayName": "LH_Insurance_Bronze"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "8697ede0-eabf-8de3-4a76-e8d3d6b6075b"
+  }
+}

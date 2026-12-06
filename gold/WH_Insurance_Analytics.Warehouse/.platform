@@ -1,0 +1,12 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Warehouse",
+    "displayName": "WH_Insurance_Analytics",
+    "description": ""
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "7ea4c3d5-e2d5-8ef4-4d1f-e4b9d5b8203d"
+  }
+}
